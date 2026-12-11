@@ -3,22 +3,59 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>TOOLVISH — Create. Convert. Optimize. Grow.</title>
+
     <meta
       name="description"
-      content="30+ fast, privacy-first browser tools for YouTube creators, video & audio conversion, image optimization, SEO checks, and text utilities. Files never leave your device."
+      content="30+ fast, privacy-first browser tools for YouTube creators, video and audio conversion, image optimization, SEO checks, and text utilities. Files never leave your device."
     />
+
     <meta name="theme-color" content="#0F1226" />
+
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+
     <link
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
   </head>
+
   <body>
+
+    <!-- Netlify Forms Detection -->
+    <form
+      name="contact"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="contact" />
+
+      <p hidden>
+        <label>
+          Don't fill this out:
+          <input name="bot-field" />
+        </label>
+      </p>
+
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <textarea name="message"></textarea>
+    </form>
+
+    <!-- React Application -->
     <div id="root"></div>
+
     <script type="module" src="/src/main.jsx"></script>
+
   </body>
 </html>
